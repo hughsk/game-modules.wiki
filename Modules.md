@@ -1,0 +1,247 @@
+Here's a list of modules that work well for games with browserify. Feel free
+to add your own, the more the merrier.
+
+### Development/Tools ###
+
+#### [beefy](http://github.com/chrisdickinson/beefy) ####
+A quick-setup development server for building projects with browserify.
+
+#### [glslify](https://github.com/chrisdickinson/glslify) ####
+A module system for GLSL that operates similarly to browserify.
+
+#### [workerify](https://github.com/shama/workerify) ####
+
+A browserify transform that lets you embed worker scripts as inline blobs.
+
+### General ###
+
+#### [ndarray](http://github.com/mikolalysenko/ndarray) ####
+A very flexible multi-dimensional array for JavaScript, worthy of its
+own section...
+
+#### [raf](http://github.com/chrisdickinson/raf) ####
+requestAnimationFrame wrapper/polyfill.
+
+#### [tic](http://github.com/shama/tic) ####
+Game loop-friendly timeout/interval methods.
+
+#### [fps](http://github.com/hughsk/fps) ####
+A simple FPS counter.
+
+#### [ticker](http://github.com/hughsk/ticker) ####
+Semi-fixed timestep for more robust game loops.
+
+#### [delta-timer](http://github.com/hughsk/delta-timer) ####
+A small module for keeping track of time in animations and games.
+
+#### [game-shell](http://github.com/mikolalysenko/game-shell) ####
+Ready to go JavaScript shell for games or other interactive demos.
+
+#### [lsb](http://github.com/hughsk/lsb) ####
+Hide string data in the least-significant bits of an array - useful for
+embedding save files in screenshots, for example.
+
+#### [workerstream](https://github.com/maxogden/workerstream) ####
+Use HTML5 web workers with the node stream API.
+
+### Procedural Generation ###
+
+#### [spatial-noise](http://github.com/mikolalysenko/spatial-noise) ####
+Spatially deterministic noise generators - 1D, 2D, 3D and 4D - in JavaScript.
+
+#### [js.perlin](https://github.com/maxogden/js.perlin) ####
+A JS [Perlin Noise](http://en.wikipedia.org/wiki/Perlin_noise) implementation.
+
+#### [simplex-noise](https://github.com/jwagner/simplex-noise.js) ####
+A JS [Simplex Noise](http://en.wikipedia.org/wiki/Simplex_noise)
+implementation.
+
+#### [cave-automata-2d](https://github.com/hughsk/cave-automata-2d) ####
+Generates caves in a 2D grid using cellular automata.
+
+### Input ###
+
+#### [vkey](http://github.com/chrisdickinson/vkey) ####
+An attempt to tame `ev.keyCode` across browsers, mapping keyboard keys
+to human-readable names.
+
+#### [kb-controls](https://github.com/maxogden/kb-controls) ####
+Poll keyboard state during your game loop, instead of listening to keyboard
+events directly.
+
+#### [gkey](http://github.com/hughsk/gkey) ####
+Human-readable button names for different brands of browser-compatible
+Gamepads.
+
+#### [gp-controls](https://github.com/hughsk/gp-controls) ####
+A module for the HTML5 gamepad API, with a similar API to kb-controls.
+
+#### [interact](http://github.com/chrisdickinson/interact) ####
+A readable stream of mouse view events, wrapping up pointer-lock and drag-stream. Used for FPS controls in voxel.js.
+
+#### [drag-stream](http://github.com/chrisdickinson/drag-stream) ####
+A streaming API for mouse drag data, which can act as a substitute for
+pointer lock if it's not available.
+
+#### [pointer-lock](http://github.com/chrisdickinson/pointer-lock) ####
+Pointer lock polyfill/wrapper API - take control of the user's mouse.
+
+#### [pointer-trap](http://github.com/chrisdickinson/pointer-lock) ####
+"Trap" the player's cursor within a canvas element, to avoid accidentally
+clicking outside of the screen and losing focus.
+
+#### [mousetrap](http://github.com/component/mousetrap) ####
+Simple library for handling keyboard shortcuts in Javascript.
+
+#### [headtrackr](https://github.com/auduno/headtrackr) ####
+Head-tracking in JavaScript using WebRTC's `getUserMedia`.
+
+#### [fullscreen](http://github.com/chrisdickinson/fullscreen) ####
+Fullscreen API wrapper/polyfill.
+
+#### [game-controller](https://npmjs.org/package/game-controller) ####
+A virtual game controller overlay for use on touchscreen devices.
+
+### Local Storage and Offline ###
+
+#### [level.js](http://github.com/maxogden/level.js) ####
+Offers [levelup](http://github.com/rvagg/node-levelup)'s API in the browser
+for easier persistent storage with IndexedDB.
+
+### Physics ###
+
+#### [aabb-2d](https://github.com/chrisdickinson/aabb-2d) ####
+2d axis aligned bounding boxes, for basic collision handling.
+
+#### [aabb-3d](https://github.com/chrisdickinson/aabb-3d) ####
+3d axis aligned bounding boxes, for basic collision handling.
+
+#### [collide-2d-tilemap](https://github.com/chrisdickinson/collide-2d-tilemap) ####
+2d tilemap collisions made simple-ish.
+
+#### [collide-3d-tilemap](https://github.com/chrisdickinson/collide-3d-tilemap) ####
+3d tilemap collisions made simple-ish.
+
+#### [spatial-events](https://github.com/chrisdickinson/spatial-events) ####
+A spatially-aware EventEmitter, designed to work in 3d space with aabb-3d.
+
+#### [spatial-trigger](https://github.com/chrisdickinson/spatial-trigger) ####
+Trigger events by combining aabb-3d and spatial-events.
+
+#### [topdown-physics](https://github.com/hughsk/topdown-physics) ####
+Basic, grid-based, 2D top-down player physics for continuous ndarrays.
+
+#### [boids](https://github.com/hughsk/boids) ####
+A lightweight implementation of Craig Reynold's Boids algorithm.
+
+### Gameplay ###
+
+#### [leveler](https://github.com/shama/leveler) ####
+A streaming stat leveling API, for classic RPG XP stats systems.
+
+### Graphics ###
+
+#### [cubic-hermite](https://github.com/mikolalysenko/cubic-hermite) ####
+[Cubic Hermite](http://en.wikipedia.org/wiki/Cubic_Hermite_spline) splines
+for smooth curves and interpolation.
+
+#### [vishull2d](http://github.com/mikolalysenko/vishull2d) ####
+Computes the visible region from a point. Useful for 2D lighting.
+
+#### [canvas-splitter](http://github.com/hughsk/canvas-splitter) ####
+Splits a canvas into smaller canvas "sprite" elements.
+
+#### [lut](http://github.com/hughsk/lut) ####
+Render RGB lookup tables to a canvas, e.g. for color grading.
+
+#### [opaque](http://github.com/hughsk/opaque) ####
+Detect if an image/canvas has any transparent pixels.
+
+#### [atlaspack](https://github.com/shama/atlaspack) ####
+Pack rectangles (or images) into a rectangle (or canvas texture atlas).
+
+### Geometry ###
+
+#### [greedy-mesher](http://github.com/mikolalysenko/greedy-mesher) ####
+An n-dimensional greedy mesher for simplifying grid- or voxel-based meshes.
+More info on why you'd want to use this on
+[0fps](http://0fps.wordpress.com/2012/06/30/meshing-in-a-minecraft-game/).
+
+#### [isosurface](https://github.com/mikolalysenko/isosurface) ####
+Generate smooth 3D meshes of an
+[isosurface](http://en.wikipedia.org/wiki/Isosurface) volume.
+
+#### [conway-hart](https://github.com/mikolalysenko/conway-hart) ####
+Generates polyhedra described with [Conway polyhedral notation](http://en.wikipedia.org/wiki/Conway_polyhedron_notation).
+
+#### [box-frustum](https://github.com/mikolalysenko/box-frustum) ####
+Used to detect if an axis-aligned bounding box is within a camera's view.
+
+### WebGL/GLSL ###
+
+#### [gl-matrix](https://github.com/toji/gl-matrix) ####
+Javascript Matrix and Vector library for High Performance WebGL apps.
+
+#### [gl-now](http://github.com/mikolalysenko/gl-now) ####
+An extension of [game-shell](http://github.com/mikolalysenko/game-shell)
+that includes a WebGL-enabled canvas.
+
+#### [gl-fbo](http://github.com/mikolalysenko/gl-fbo) ####
+A lightweight wrapper for WebGL framebuffers.
+
+#### [gl-shader](http://github.com/mikolalysenko/gl-shader) ####
+A lightweight wrapper for WebGL shaders.
+
+#### [gl-texture2d](http://github.com/mikolalysenko/gl-texture2d) ####
+An [ndarray](http://github.com/mikolalysenko/ndarray)-compatible wrapper for
+WebGLTexture objects.
+
+#### [glsl-exports](http://github.com/mikolalysenko/glsl-exports) ####
+Finds all the uniforms and attributes for a fragment shader.
+
+#### [webgl-texture3d](http://github.com/hughsk/webgl-texture3d) ####
+Workaround GLSL function for using 3D textures in WebGL.
+
+### Audio ###
+
+#### [detect-pitch](http://github.com/mikolalysenko/detect-pitch) ####
+Low-level pitch detection module.
+
+#### [jsynth](https://github.com/NHQ/jsynth) ####
+Generate audio purely with JavaScript in the browser. Has a
+[baudio](http://npmjs.org/package/baudio)-compatible API.
+WebKit/Blink only.
+
+### Asset Managment/Wrangling ###
+
+#### [image-loaded](http://github.com/hughsk/image-loaded) ####
+Calls a callback once/if an image has loaded.
+
+#### [tmx](https://github.com/Schoonology/tmx) ####
+A simple streaming TMX file parser - can be used to import maps made with the
+Tiled editor into your HTML5 games.
+
+#### [envify](https://github.com/hughsk/envify) ####
+Browserify transform to bake Node-style environment variables into a script.
+
+#### [uglifyify](https://github.com/hughsk/uglifyify) ####
+A browserify transform to minify modules as they're loaded, resulting in
+slightly smaller builds - best used with envify to allow for conditional
+builds.
+
+### Network IO ###
+
+#### [socket.io](https://github.com/learnboost/socket.io) ####
+Realtime application framework for Node.JS, with HTML5 WebSockets and cross-browser fallbacks support.
+
+#### [shoe](https://github.com/substack/shoe) ####
+A streaming API for WebSocket module
+[sockjs](https://github.com/sockjs/sockjs-node).
+
+#### [sse-stream](https://github.com/chrisdickinson/sse-stream) ####
+A streaming module for [Server-Sent Events](http://www.html5rocks.com/en/tutorials/eventsource/basics/),
+an HTTP read-only alternative to websockets (it's much easier to deploy).
+
+#### [peerjs](https://github.com/peers/peerjs) ####
+Peer-to-peer data in the browser. A complete API wrapper for WebRTC's
+P2P functionality.
