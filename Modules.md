@@ -86,7 +86,7 @@ pointer lock if it's not available.
 #### [pointer-lock](http://github.com/chrisdickinson/pointer-lock) ####
 Pointer lock polyfill/wrapper API - take control of the user's mouse.
 
-#### [pointer-trap](http://github.com/chrisdickinson/pointer-lock) ####
+#### [pointer-trap](https://github.com/hughsk/pointer-trap) ####
 "Trap" the player's cursor within a canvas element, to avoid accidentally
 clicking outside of the screen and losing focus.
 
