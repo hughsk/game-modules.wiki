@@ -9,9 +9,9 @@ A quick-setup development server for building projects with browserify.
 #### [glslify](https://github.com/chrisdickinson/glslify) ####
 A module system for GLSL that operates similarly to browserify.
 
-#### [workerify](https://github.com/shama/workerify) ####
+#### [webworkerify](https://github.com/substack/webworkify) ####
 
-A browserify transform that lets you embed worker scripts as inline blobs.
+launch a web worker that can require() in the browser with browserify.
 
 ### General ###
 
@@ -131,6 +131,21 @@ Trigger events by combining aabb-3d and spatial-events.
 #### [topdown-physics](https://github.com/hughsk/topdown-physics) ####
 Basic, grid-based, 2D top-down player physics for continuous ndarrays.
 
+#### [box2dweb-commonjs](http://npmjs.org/package/box2dweb-commonjs) ####
+A CommonJS-friendly version of [box2dweb](http://code.google.com/p/box2dweb/).
+
+#### [box2d-events](https://github.com/hughsk/box2d-events) ####
+Wraps box2dweb's ContactListeners to enable an EventEmitter API for both the
+whole world and individual fixtures.
+
+#### [box2d-player](https://github.com/hughsk/box2d-player) ####
+A jumping player for quick prototyping/demos.
+
+#### [continuous-box2d](https://github.com/hughsk/continuous-box2d) ####
+Automatically create and remove bodies to fit a
+[continuous ndarray](http://github.com/hughsk/ndarray-continuous), so you can
+get an infinite grid with realistic physics.
+
 #### [boids](https://github.com/hughsk/boids) ####
 A lightweight implementation of Craig Reynold's Boids algorithm.
 
@@ -229,7 +244,7 @@ A browserify transform to minify modules as they're loaded, resulting in
 slightly smaller builds - best used with envify to allow for conditional
 builds.
 
-### Network IO ###
+### Network I/O ###
 
 #### [socket.io](https://github.com/learnboost/socket.io) ####
 Realtime application framework for Node.JS, with HTML5 WebSockets and cross-browser fallbacks support.
@@ -245,3 +260,8 @@ an HTTP read-only alternative to websockets (it's much easier to deploy).
 #### [peerjs](https://github.com/peers/peerjs) ####
 Peer-to-peer data in the browser. A complete API wrapper for WebRTC's
 P2P functionality.
+
+### UI ###
+
+#### [cettings](https://github.com/shama/cettings) ####
+HTML settings inputs that work well for a game, e.g. setting keyboard bindings.
