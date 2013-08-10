@@ -10,14 +10,21 @@ A quick-setup development server for building projects with browserify.
 A module system for GLSL that operates similarly to browserify.
 
 #### [webworkerify](https://github.com/substack/webworkify) ####
-
 launch a web worker that can require() in the browser with browserify.
 
 ### General ###
 
-#### [ndarray](http://github.com/mikolalysenko/ndarray) ####
-A very flexible multi-dimensional array for JavaScript, worthy of its
-own section...
+#### [game-shell](http://github.com/mikolalysenko/game-shell) ####
+Ready to go JavaScript shell for games or other interactive demos.
+
+#### [lsb](http://github.com/hughsk/lsb) ####
+Hide string data in the least-significant bits of an array - useful for
+embedding save files in screenshots, for example.
+
+#### [workerstream](https://github.com/maxogden/workerstream) ####
+Use HTML5 web workers with the node stream API.
+
+### Handling Time ###
 
 #### [raf](http://github.com/chrisdickinson/raf) ####
 requestAnimationFrame wrapper/polyfill.
@@ -33,16 +40,6 @@ Semi-fixed timestep for more robust game loops.
 
 #### [delta-timer](http://github.com/hughsk/delta-timer) ####
 A small module for keeping track of time in animations and games.
-
-#### [game-shell](http://github.com/mikolalysenko/game-shell) ####
-Ready to go JavaScript shell for games or other interactive demos.
-
-#### [lsb](http://github.com/hughsk/lsb) ####
-Hide string data in the least-significant bits of an array - useful for
-embedding save files in screenshots, for example.
-
-#### [workerstream](https://github.com/maxogden/workerstream) ####
-Use HTML5 web workers with the node stream API.
 
 ### Procedural Generation ###
 
@@ -102,6 +99,9 @@ Fullscreen API wrapper/polyfill.
 #### [game-controller](https://npmjs.org/package/game-controller) ####
 A virtual game controller overlay for use on touchscreen devices.
 
+#### [drag-and-drop-files](https://github.com/mikolalysenko/drag-and-drop-files) ####
+Handle file drag-and-drop events without all the Yak shaving.
+
 ### Local Storage and Offline ###
 
 #### [level.js](http://github.com/maxogden/level.js) ####
@@ -148,6 +148,19 @@ get an infinite grid with realistic physics.
 
 #### [boids](https://github.com/hughsk/boids) ####
 A lightweight implementation of Craig Reynold's Boids algorithm.
+
+### Data Structures ###
+
+#### [ndarray](http://github.com/mikolalysenko/ndarray) ####
+A very flexible multi-dimensional array for JavaScript, worthy of its
+own section...
+
+#### [segment-tree](https://github.com/mikolalysenko/segment-tree) ####
+A minimal implementation of a segment tree for storing run-length encoded arrays with updates.
+
+#### [morton-page](https://github.com/mikolalysenko/morton-page) ####
+A data structure for maintaining a list of pages keyed by (also known as z-order or interleaving).
+Useful for increasing speed and reducing object allocations.
 
 ### Gameplay ###
 
@@ -216,6 +229,12 @@ Finds all the uniforms and attributes for a fragment shader.
 
 #### [webgl-texture3d](http://github.com/hughsk/webgl-texture3d) ####
 Workaround GLSL function for using 3D textures in WebGL.
+
+#### [ao-mesher](https://github.com/mikolalysenko/ao-mesher) ####
+A voxel mesher for ndarrays that handles ambient occlusion and transparency.
+
+#### [ao-shader](https://github.com/mikolalysenko/ao-shader) ####
+Shader for use with ao-mesher.
 
 ### Audio ###
 
