@@ -9,7 +9,7 @@ A quick-setup development server for building projects with browserify.
 #### [glslify](https://github.com/chrisdickinson/glslify) ####
 A module system for GLSL that operates similarly to browserify.
 
-#### [webworkerify](https://github.com/substack/webworkify) ####
+#### [webworkify](https://github.com/substack/webworkify) ####
 launch a web worker that can require() in the browser with browserify.
 
 ### General ###
@@ -162,6 +162,13 @@ A minimal implementation of a segment tree for storing run-length encoded arrays
 A data structure for maintaining a list of pages keyed by (also known as z-order or interleaving).
 Useful for increasing speed and reducing object allocations.
 
+#### [circular-list](https://github.com/hughsk/circular-list) ####
+A circular linked list - handy for situations when you're adding/removing a lot of objects
+in quick succession, and don't need to be able to index them.
+
+#### [object-pool](https://github.com/hughsk/object-pool) ####
+A convenience module for pooling/recycling objects easily.
+
 ### Gameplay ###
 
 #### [leveler](https://github.com/shama/leveler) ####
@@ -284,3 +291,13 @@ P2P functionality.
 
 #### [cettings](https://github.com/shama/cettings) ####
 HTML settings inputs that work well for a game, e.g. setting keyboard bindings.
+
+### Design Patterns ###
+
+#### [bindle](https://github.com/hughsk/bindle) ####
+An EventEmitter-style base class, which lets you use a similar API without worrying about
+duplicate the functions/objects that come with each listener/event. Useful in situations
+where you might want *a lot* of listeners with matching events and handlers.
+
+#### [bindlestiff](https://github.com/hughsk/bindlestiff) ####
+A light entity/component system that should integrate easily with other projects.
