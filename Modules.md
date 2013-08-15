@@ -87,6 +87,9 @@ A module for the HTML5 gamepad API, with a similar API to kb-controls.
 #### [interact](http://github.com/chrisdickinson/interact) ####
 A readable stream of mouse view events, wrapping up pointer-lock and drag-stream. Used for FPS controls in voxel.js.
 
+#### [keycode](https://github.com/timoxley/keycode) ####
+Convert between keyboard keycodes and keynames and vice versa.
+
 #### [drag-stream](http://github.com/chrisdickinson/drag-stream) ####
 A streaming API for mouse drag data, which can act as a substitute for
 pointer lock if it's not available.
