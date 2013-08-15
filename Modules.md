@@ -268,6 +268,9 @@ Calls a callback once/if an image has loaded.
 A simple streaming TMX file parser - can be used to import maps made with the
 Tiled editor into your HTML5 games.
 
+#### [tmx-parser](https://github.com/superjoe30/node-tmx-parser) ####
+Parse and load [tiled map editor](http://mapeditor.org) files into a JavaScript object. Supports all encoding types and all fields.
+
 #### [envify](https://github.com/hughsk/envify) ####
 Browserify transform to bake Node-style environment variables into a script.
 
