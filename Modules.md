@@ -269,7 +269,7 @@ A simple streaming TMX file parser - can be used to import maps made with the
 Tiled editor into your HTML5 games.
 
 #### [tmx-parser](https://github.com/superjoe30/node-tmx-parser) ####
-Parse and load [tiled map editor](http://mapeditor.org) files into a JavaScript object. Supports all encoding types and all fields.
+Parse and load [tiled map editor](http://mapeditor.org) files into a JavaScript object. Supports all encoding types and all fields. See also [chem-tmx](https://github.com/superjoe30/chem-tmx) for a plugin that works directly with [chem](https://github.com/superjoe30/chem/).
 
 #### [envify](https://github.com/hughsk/envify) ####
 Browserify transform to bake Node-style environment variables into a script.
