@@ -6,6 +6,9 @@ to add your own, the more the merrier.
 #### [beefy](http://github.com/chrisdickinson/beefy) ####
 A quick-setup development server for building projects with browserify.
 
+#### [chem](https://github.com/superjoe30/chem) ####
+A canvas-based 2D game engine and toolchain optimized for rapid development using browserify as its module system.
+
 #### [glslify](https://github.com/chrisdickinson/glslify) ####
 A module system for GLSL that operates similarly to browserify.
 
@@ -48,6 +51,9 @@ Spatially deterministic noise generators - 1D, 2D, 3D and 4D - in JavaScript.
 
 #### [js.perlin](https://github.com/maxogden/js.perlin) ####
 A JS [Perlin Noise](http://en.wikipedia.org/wiki/Perlin_noise) implementation.
+
+#### [perlin-noise](https://github.com/superjoe30/node-perlin-noise) ####
+Simple perlin noise generator.
 
 #### [simplex-noise](https://github.com/jwagner/simplex-noise.js) ####
 A JS [Simplex Noise](http://en.wikipedia.org/wiki/Simplex_noise)
