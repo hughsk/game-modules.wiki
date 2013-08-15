@@ -312,6 +312,12 @@ P2P functionality.
 #### [cettings](https://github.com/shama/cettings) ####
 HTML settings inputs that work well for a game, e.g. setting keyboard bindings.
 
+#### [comma-it](https://github.com/AvnerCohen/comma-it) ####
+Add commas to numbers to turn them into amounts.
+
+#### [zfill](https://github.com/superjoe30/node-zfill) ####
+Simple function to pad a number with zeroes.
+
 ### Design Patterns ###
 
 #### [bindle](https://github.com/hughsk/bindle) ####
