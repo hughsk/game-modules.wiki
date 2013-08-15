@@ -160,6 +160,9 @@ Automatically create and remove bodies to fit a
 [continuous ndarray](http://github.com/hughsk/ndarray-continuous), so you can
 get an infinite grid with realistic physics.
 
+#### [chipmunk](https://github.com/josephg/chipmunk-js) ####
+2D physics engine. See [chipmunk-physics](http://chipmunk-physics.net/).
+
 #### [boids](https://github.com/hughsk/boids) ####
 A lightweight implementation of Craig Reynold's Boids algorithm.
 
