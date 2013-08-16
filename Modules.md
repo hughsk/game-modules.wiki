@@ -3,7 +3,7 @@ to add your own, the more the merrier.
 
 ### Projects/Frameworks ###
 
-### [voxel.js](http://voxeljs.com/) ###
+#### [voxel.js](http://voxeljs.com/) ####
 
 Modular minecraft in the browser! A lot of these modules were written for
 and/or used in voxel.js - if you're getting started, you should try playing
@@ -12,7 +12,7 @@ with this first and consider creating a module.
 #### [chem](https://github.com/superjoe30/chem) ####
 A canvas-based 2D game engine and toolchain optimized for rapid development using browserify as its module system.
 
-### [crtrdg](http://crtrdg.github.io) ###
+#### [crtrdg](http://crtrdg.github.io) ####
 
 A small module-oriented 2D game framework - a couple of weeks old right now.
 
