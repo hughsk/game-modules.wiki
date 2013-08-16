@@ -1,11 +1,6 @@
 Here's a list of modules that work well for games with browserify. Feel free
 to add your own, the more the merrier.
 
-### Algorithms ###
-
-#### [a-star](https://github.com/superjoe30/node-astar) ####
-[A* search algorithm](http://en.wikipedia.org/wiki/A*_search_algorithm).
-
 ### Development/Tools ###
 
 #### [beefy](http://github.com/chrisdickinson/beefy) ####
@@ -25,12 +20,17 @@ launch a web worker that can require() in the browser with browserify.
 #### [game-shell](http://github.com/mikolalysenko/game-shell) ####
 Ready to go JavaScript shell for games or other interactive demos.
 
+#### [workerstream](https://github.com/maxogden/workerstream) ####
+Use HTML5 web workers with the node stream API.
+
+### Algorithms ###
+
+#### [a-star](https://github.com/superjoe30/node-astar) ####
+[A* search algorithm](http://en.wikipedia.org/wiki/A*_search_algorithm).
+
 #### [lsb](http://github.com/hughsk/lsb) ####
 Hide string data in the least-significant bits of an array - useful for
 embedding save files in screenshots, for example.
-
-#### [workerstream](https://github.com/maxogden/workerstream) ####
-Use HTML5 web workers with the node stream API.
 
 ### Handling Time ###
 
