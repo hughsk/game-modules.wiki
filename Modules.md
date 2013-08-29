@@ -61,6 +61,10 @@ Semi-fixed timestep for more robust game loops.
 #### [delta-timer](http://github.com/hughsk/delta-timer) ####
 A small module for keeping track of time in animations and games.
 
+#### [right-now](http://github.com/hughsk/right-now) ####
+Get the most accurate possible timestamp available to your environment:
+useful for animation loops and precision benchmarking.
+
 ### Procedural Generation ###
 
 #### [spatial-noise](http://github.com/mikolalysenko/spatial-noise) ####
