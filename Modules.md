@@ -245,6 +245,16 @@ Generates polyhedra described with [Conway polyhedral notation](http://en.wikipe
 #### [box-frustum](https://github.com/mikolalysenko/box-frustum) ####
 Used to detect if an axis-aligned bounding box is within a camera's view.
 
+#### [triangle-normal](https://github.com/hughsk/triangle-normal) ####
+Computes the normal vector of a single triangle's face.
+
+#### [heightmap-mesher](https://github.com/hughsk/heightmap-mesher) ####
+Takes a heightmap stored as a 2D [ndarray](http://github.com/hughsk/ndarray/) and generates
+a 3D mesh for you to use (stored in a `Float32Array`).
+
+#### [mesh-normals](http://github.com/hughsk/mesh-normals) ####
+Takes a mesh stored in an array of vertices, and computes the normal vectors for each triangle.
+
 ### WebGL/GLSL ###
 
 #### [gl-matrix](https://github.com/toji/gl-matrix) ####
