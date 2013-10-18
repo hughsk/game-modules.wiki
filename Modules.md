@@ -14,7 +14,7 @@ A canvas-based 2D game engine and toolchain optimized for rapid development usin
 
 #### [crtrdg](http://crtrdg.github.io) ####
 
-A small module-oriented 2D game framework - a couple of weeks old right now.
+A small module-oriented 2D game framework.
 
 ### Development/Tools ###
 
