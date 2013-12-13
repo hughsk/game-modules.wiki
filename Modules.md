@@ -245,6 +245,14 @@ Generates polyhedra described with [Conway polyhedral notation](http://en.wikipe
 #### [box-frustum](https://github.com/mikolalysenko/box-frustum) ####
 Used to detect if an axis-aligned bounding box is within a camera's view.
 
+#### [eye-vector](http://github.com/hughsk/eye-vector) ####
+Extract the eye vector (camera position) from a view matrix - useful if you're using something like
+[orbit-camera](http://github.com/mikolalysenko/orbit-camera) where the
+resulting position isn't provided for you.
+
+#### [orbit-camera](http://github.com/mikolalysenko/orbit-camera) ####
+A simple arcball camera built on top of gl-matrix.
+
 #### [triangle-normal](https://github.com/hughsk/triangle-normal) ####
 Computes the normal vector of a single triangle's face.
 
@@ -253,7 +261,12 @@ Takes a heightmap stored as a 2D [ndarray](http://github.com/hughsk/ndarray/) an
 a 3D mesh for you to use (stored in a `Float32Array`).
 
 #### [mesh-normals](http://github.com/hughsk/mesh-normals) ####
-Takes a mesh stored in an array of vertices, and computes the normal vectors for each triangle.
+Given a list of vertices and faces, generate the normals for a triangle mesh.
+
+#### [unindex-mesh](http://github.com/hughsk/unindex-mesh) ####
+Takes a list of vertices and faces, giving you back an array of individual
+triangles. Can use this to properly calculate face normals, making it possible
+to pull off the "low poly" look.
 
 ### WebGL/GLSL ###
 
@@ -277,6 +290,15 @@ WebGLTexture objects.
 #### [glsl-exports](http://github.com/mikolalysenko/glsl-exports) ####
 Finds all the uniforms and attributes for a fragment shader.
 
+#### [gl-catch-context](http://github.com/hughsk/gl-catch-context) ####
+Retrieve any newly created WebGL contexts as they're being created. Useful for
+instrumentation.
+
+#### [gl-shader-hook](http://github.com/hughsk/gl-shader-hook) ####
+Instruments WebGL shaders to keep track of updates and modify existing shaders
+on the fly. Basically all you need to build a basic version of Firefox's
+[GLSL shader editor](https://developer.mozilla.org/en-US/docs/Tools/Shader_Editor)!
+
 #### [webgl-texture3d](http://github.com/hughsk/webgl-texture3d) ####
 Workaround GLSL function for using 3D textures in WebGL.
 
@@ -285,6 +307,20 @@ A voxel mesher for ndarrays that handles ambient occlusion and transparency.
 
 #### [ao-shader](https://github.com/mikolalysenko/ao-shader) ####
 Shader for use with ao-mesher.
+
+### glslify ###
+
+These repos won't work directly with browserify, but instead with [Chris Dickinson](http://github.com/chrisdickinson)'s [glslify](http://github.com/chrisdickinson/glslify): the equivalent for GLSL code.
+
+#### [glsl-point-light](http://github.com/hughsk/glsl-point-light) ####
+A reusable point light function - diffuse only for the time being.
+
+#### [glsl-fog](http://github.com/hughsk/glsl-fog) ####
+Functions for calculating fog density.
+
+#### [glsl-noise](http://github.com/hughsk/glsl-noise) ####
+The well-known [webgl-noise](http://github.com/ashima/webgl-noise) functions
+bundled into an NPM package.
 
 ### Audio ###
 
