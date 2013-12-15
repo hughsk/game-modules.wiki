@@ -260,8 +260,19 @@ Computes the normal vector of a single triangle's face.
 Takes a heightmap stored as a 2D [ndarray](http://github.com/hughsk/ndarray/) and generates
 a 3D mesh for you to use (stored in a `Float32Array`).
 
+#### [face-normals](https://github.com/hughsk/face-normals) ####
+Given an array of triangles' vertices, return a `Float32Array` of their normal vectors.
+Used for purely "flat" shading, e.g. in low-poly art.
+
+#### [normals](http://github.com/mikolalysenko/normals) ####
+Given a list of vertices and faces, generate the normals for a triangle mesh.
+Offers methods for both flat and smooth shading (face and vertex normals,
+respectively).
+
 #### [mesh-normals](http://github.com/hughsk/mesh-normals) ####
 Given a list of vertices and faces, generate the normals for a triangle mesh.
+Intended for semi-flat shading: it calculates both the vertex and face normals,
+and lerps them based on a "smoothness" variable.
 
 #### [unindex-mesh](http://github.com/hughsk/unindex-mesh) ####
 Takes a list of vertices and faces, giving you back an array of individual
