@@ -209,6 +209,13 @@ A streaming stat leveling API, for classic RPG XP stats systems.
 
 ### Graphics ###
 
+#### [cam3d](https://www.npmjs.org/package/cam3d)
+
+3D perspective and orthographic camera utilities for Canvas, Dom, or WebGL.
+
+#### [interpolation](https://www.npmjs.org/package/interpolation)
+Bare-bones [linear interpolation](http://en.wikipedia.org/wiki/Linear_interpolation) and [smoothstep](http://en.wikipedia.org/wiki/Smoothstep) functions.
+
 #### [cubic-hermite](https://github.com/mikolalysenko/cubic-hermite) ####
 [Cubic Hermite](http://en.wikipedia.org/wiki/Cubic_Hermite_spline) splines
 for smooth curves and interpolation.
@@ -281,8 +288,15 @@ to pull off the "low poly" look.
 
 ### WebGL/GLSL ###
 
+#### [kami](https://www.npmjs.org/package/kami)
+
+A lightweight WebGL renderer and set of low-level utilities for context management, sprite batching, texture handling, shader compilation, and vertex data.
+
 #### [gl-matrix](https://github.com/toji/gl-matrix) ####
 Javascript Matrix and Vector library for High Performance WebGL apps.
+
+#### [vecmath](https://www.npmjs.org/package/vecmath)
+A rewrite of gl-matrix that focuses on cleaner end-user code, using objects instead of typed arrays. 
 
 #### [gl-now](http://github.com/mikolalysenko/gl-now) ####
 An extension of [game-shell](http://github.com/mikolalysenko/game-shell)
