@@ -210,7 +210,6 @@ A streaming stat leveling API, for classic RPG XP stats systems.
 ### Graphics ###
 
 #### [cam3d](https://www.npmjs.org/package/cam3d)
-
 3D perspective and orthographic camera utilities for Canvas, Dom, or WebGL.
 
 #### [interpolation](https://www.npmjs.org/package/interpolation)
