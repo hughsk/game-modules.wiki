@@ -8,6 +8,6 @@ with this first and consider creating a module.
 
 Canvas-based game engine and toolchain optimized for rapid development, inspired by [pyglet](http://www.pyglet.org/).
 
-### [crtrdg](http://crtrdg.github.io) ###
+### [crtrdg](http://crtrdg.com) ###
 
-A small module-oriented 2D game framework - a couple of weeks old right now.
+A small module-oriented 2D game framework.
