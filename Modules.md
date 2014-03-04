@@ -65,6 +65,9 @@ A small module for keeping track of time in animations and games.
 Get the most accurate possible timestamp available to your environment:
 useful for animation loops and precision benchmarking.
 
+#### [gameloop](http://github.com/sethvincent/gameloop) ####
+The core methods/events of a game loop: start, end, pause, resume, update, draw. Uses requestAnimationFrame for updates.
+
 ### Procedural Generation ###
 
 #### [spatial-noise](http://github.com/mikolalysenko/spatial-noise) ####
