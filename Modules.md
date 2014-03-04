@@ -237,6 +237,9 @@ Detect if an image/canvas has any transparent pixels.
 #### [atlaspack](https://github.com/shama/atlaspack) ####
 Pack rectangles (or images) into a rectangle (or canvas texture atlas).
 
+#### [sprite-2d](https://github.com/sethvincent/sprite-2d) ####
+Loop through frames of a spritesheet for 2d games & animations.
+
 ### Geometry ###
 
 #### [greedy-mesher](http://github.com/mikolalysenko/greedy-mesher) ####
@@ -363,6 +366,9 @@ WebKit/Blink only.
 
 #### [image-loaded](http://github.com/hughsk/image-loaded) ####
 Calls a callback once/if an image has loaded.
+
+#### [load-images](http://github.com/sethvincent/load-images) ####
+Pre-load images for games, animations, etc. before the game starts.
 
 #### [tmx](https://github.com/Schoonology/tmx) ####
 A simple streaming TMX file parser - can be used to import maps made with the
