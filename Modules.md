@@ -18,7 +18,7 @@ A small module-oriented 2D game framework.
 
 #### [Excalibur](http://excaliburjs.com/) ####
 
-Extensive framework, which [added Brwoserify support in v0.3](https://github.com/excaliburjs/Excalibur/issues/312).
+Extensive framework, which [added browserify support in v0.3](https://github.com/excaliburjs/Excalibur/issues/312).
 
 ### Development/Tools ###
 
