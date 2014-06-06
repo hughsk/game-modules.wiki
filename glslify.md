@@ -11,6 +11,9 @@ Fast GLSL conversion from HSV color to RGB.
 ### [glsl-noise](https://github.com/hughsk/glsl-noise) ###
 webgl-noise shaders ported to work with glslify.
 
+### [glsl-random](https://github.com/mattdesl/glsl-random) ###
+basic pseudo-random 2D noise utility
+
 ## Lighting ##
 
 ### [glsl-directional-light](https://github.com/hughsk/glsl-directional-light) ###
