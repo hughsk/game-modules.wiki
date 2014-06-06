@@ -1,0 +1,39 @@
+These repos won't work directly with browserify, but instead with [Chris Dickinson](http://github.com/chrisdickinson/)'s [glslify](http://github.com/chrisdickinson/glslify): a node-style module system for GLSL code that lets you publish shaders to npm.
+
+## General ##
+
+### [glsl-easings](https://github.com/hughsk/glsl-easings) ###
+Robert Penner's easing functions ported to GLSL.
+
+### [glsl-hsv2rgb](https://github.com/hughsk/glsl-hsv2rgb) ###
+Fast GLSL conversion from HSV color to RGB.
+
+### [glsl-noise](https://github.com/hughsk/glsl-noise) ###
+webgl-noise shaders ported to work with glslify.
+
+## Lighting ##
+
+### [glsl-directional-light](https://github.com/hughsk/glsl-directional-light) ###
+A reusable directional light function.
+
+### [glsl-point-light](https://github.com/hughsk/glsl-point-light) ###
+A reusable point light function.
+
+### [glsl-hemisphere-light](https://github.com/hughsk/glsl-hemisphere-light) ###
+A reusable hemisphere light function.
+
+### [matcap](http://github.com/hughsk/matcap) ###
+GLSL shaders for calculating/rendering [Spherical Environment Maps](http://www.clicktorelease.com/blog/creating-spherical-environment-mapping-shader), or "matcaps".
+
+## Environment ##
+
+### [glsl-fog](https://github.com/hughsk/glsl-fog) ###
+Basic fog functions for GLSL.
+
+## Transform Streams ##
+
+### [glslify-hex](https://github.com/hughsk/glslify-hex) ###
+A transform stream for glslify that replaces CSS-style hexadecimal colors with `vec3/vec4` definitions.
+
+### [glslify-import](https://github.com/hughsk/glslify-import) ###
+A transform stream for glslify that adds an `import` directive to your shaders.
