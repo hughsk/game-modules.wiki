@@ -1,2 +1,2 @@
-* [Modules](https://github.com/hughsk/game-modules/wiki/Modules)
-* [Projects](https://github.com/hughsk/game-modules/wiki/Projects)
+* [Browserify Modules](https://github.com/hughsk/game-modules/wiki/Modules)
+* [glslify Modules](https://github.com/hughsk/game-modules/wiki/glslify)
