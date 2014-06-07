@@ -11,6 +11,9 @@ Fast GLSL conversion from HSV color to RGB.
 ### [glsl-noise](https://github.com/hughsk/glsl-noise) ###
 webgl-noise shaders ported to work with glslify.
 
+### [glsl-luma](http://github.com/hughsk/glsl-luma) ###
+Get the luma (brightness) of an RGB color in GLSL. Useful for converting images to greyscale.
+
 ### [glsl-random](https://github.com/mattdesl/glsl-random) ###
 basic pseudo-random 2D noise utility
 
@@ -27,6 +30,11 @@ A reusable hemisphere light function.
 
 ### [matcap](http://github.com/hughsk/matcap) ###
 GLSL shaders for calculating/rendering [Spherical Environment Maps](http://www.clicktorelease.com/blog/creating-spherical-environment-mapping-shader), or "matcaps".
+
+## Post-Processing ##
+
+### [glsl-dither](https://github.com/hughsk/glsl-dither) ###
+Bayer matrix dithering in GLSL – useful for making your renders look like they came from the 90s.
 
 ## Environment ##
 
