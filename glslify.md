@@ -41,10 +41,15 @@ Bayer matrix dithering in GLSL – useful for making your renders look like they
 ### [glsl-fog](https://github.com/hughsk/glsl-fog) ###
 Basic fog functions for GLSL.
 
-## Transform Streams ##
+## GLSL Transform Streams ##
 
 ### [glslify-hex](https://github.com/hughsk/glslify-hex) ###
 A transform stream for glslify that replaces CSS-style hexadecimal colors with `vec3/vec4` definitions.
 
 ### [glslify-import](https://github.com/hughsk/glslify-import) ###
 A transform stream for glslify that adds an `import` directive to your shaders.
+
+## JavaScript Transform Streams ##
+
+### [glslify-live](http://github.com/hughsk/glslify-live) ###
+A development transform that transparently adds live reloading to your glslify shaders.
