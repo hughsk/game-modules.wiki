@@ -36,6 +36,9 @@ GLSL shaders for calculating/rendering [Spherical Environment Maps](http://www.c
 ### [glsl-dither](https://github.com/hughsk/glsl-dither) ###
 Bayer matrix dithering in GLSL – useful for making your renders look like they came from the 90s.
 
+### [glsl-lut](https://github.com/mattdesl/glsl-lut) ###
+Lookup table based color transforms for advanced filters like color balance, contrast, selective color, etc.
+
 ## Environment ##
 
 ### [glsl-fog](https://github.com/hughsk/glsl-fog) ###
