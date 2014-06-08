@@ -56,3 +56,6 @@ A transform stream for glslify that adds an `import` directive to your shaders.
 
 ### [glslify-live](http://github.com/hughsk/glslify-live) ###
 A development transform that transparently adds live reloading to your glslify shaders.
+
+### [glslify-optimize](https://github.com/hughsk/glslify-optimize) ###
+Optimizes your glslify shaders for low-powered/mobile devices.
