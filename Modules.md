@@ -189,6 +189,9 @@ get an infinite grid with realistic physics.
 #### [boids](https://github.com/hughsk/boids) ####
 A lightweight implementation of Craig Reynold's Boids algorithm.
 
+#### [box-collide](https://github.com/substack/box-collide) ####
+Return whether two boxes or points are colliding in 2d.
+
 ### Data Structures ###
 
 #### [ndarray](http://github.com/mikolalysenko/ndarray) ####
