@@ -39,7 +39,8 @@ Bayer matrix dithering in GLSL – useful for making your renders look like they
 ### [glsl-lut](https://github.com/mattdesl/glsl-lut) ###
 Lookup table based color transforms for advanced filters like color balance, contrast, selective color, etc.
 
-## Environment ##
+### [glsl-fxaa](https://github.com/mattdesl/glsl-fxaa) ###
+Fast Approximate Anti-Aliasing, a screen-space AA technique that is ideal if you are doing other post-processing passes (since WebGL only supports MSAA on some browsers, and only on the main buffer). 
 
 ### [glsl-fog](https://github.com/hughsk/glsl-fog) ###
 Basic fog functions for GLSL.
