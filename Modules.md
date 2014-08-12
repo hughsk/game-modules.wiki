@@ -345,21 +345,25 @@ A voxel mesher for ndarrays that handles ambient occlusion and transparency.
 #### [ao-shader](https://github.com/mikolalysenko/ao-shader) ####
 Shader for use with ao-mesher.
 
+#### [gl-quad](https://www.npmjs.org/package/gl-quad) ####
+Draws a quad to the screen.
+
+#### [gl-textured-quad](https://www.npmjs.org/package/gl-textured-quad) ####
+Draws a textured quad to the screen.
+
+#### [gl-vignette-background](https://www.npmjs.org/package/gl-vignette-background) ####
+Draws a soft vignette background, using gl-quad. 
+
 ### glslify ###
 
 These repos won't work directly with browserify, but instead with [Chris Dickinson](http://github.com/chrisdickinson)'s [glslify](http://github.com/chrisdickinson/glslify): the equivalent for GLSL code.
 
-#### [glsl-point-light](http://github.com/hughsk/glsl-point-light) ####
-A reusable point light function - diffuse only for the time being.
-
-#### [glsl-fog](http://github.com/hughsk/glsl-fog) ####
-Functions for calculating fog density.
-
-#### [glsl-noise](http://github.com/hughsk/glsl-noise) ####
-The well-known [webgl-noise](http://github.com/ashima/webgl-noise) functions
-bundled into an NPM package.
+[List of glslify modules](https://github.com/hughsk/game-modules/wiki/glslify)
 
 ### Audio ###
+
+#### [web-audio-analyser](https://github.com/hughsk/web-audio-analyser) ####
+WebAudio analyser for frequencies and waveform data.
 
 #### [detect-pitch](http://github.com/mikolalysenko/detect-pitch) ####
 Low-level pitch detection module.
