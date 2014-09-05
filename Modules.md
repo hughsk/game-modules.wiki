@@ -192,6 +192,12 @@ A lightweight implementation of Craig Reynold's Boids algorithm.
 #### [box-collide](https://github.com/substack/box-collide) ####
 Return whether two boxes or points are colliding in 2d.
 
+#### [point-circle-collision](https://github.com/mattdesl/point-circle-collision)
+Return true if a point is inside a circle.
+
+#### [line-circle-collision](https://github.com/mattdesl/is-undo-redo)
+Return true if a circle and line collide. 
+
 ### Data Structures ###
 
 #### [ndarray](http://github.com/mikolalysenko/ndarray) ####
@@ -305,10 +311,7 @@ to pull off the "low poly" look.
 A lightweight WebGL renderer and set of low-level utilities for context management, sprite batching, texture handling, shader compilation, and vertex data.
 
 #### [gl-matrix](https://github.com/toji/gl-matrix) ####
-Javascript Matrix and Vector library for High Performance WebGL apps.
-
-#### [vecmath](https://www.npmjs.org/package/vecmath)
-A rewrite of gl-matrix that focuses on cleaner end-user code, using objects instead of typed arrays. 
+Javascript Matrix and Vector library for High Performance WebGL apps. Also see [gl-mat4](https://github.com/stackgl/gl-mat4) and [gl-mat3](https://github.com/stackgl/gl-mat3).
 
 #### [gl-now](http://github.com/mikolalysenko/gl-now) ####
 An extension of [game-shell](http://github.com/mikolalysenko/game-shell)
