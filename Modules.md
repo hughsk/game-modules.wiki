@@ -139,6 +139,12 @@ A virtual game controller overlay for use on touchscreen devices.
 #### [drag-and-drop-files](https://github.com/mikolalysenko/drag-and-drop-files) ####
 Handle file drag-and-drop events without all the Yak shaving.
 
+#### [mouse-event-offset](https://github.com/mattdesl/mouse-event-offset) ####
+Get relative offsetX/offsetY for mouse events within a DOM element.
+
+#### [is-undo-redo](https://github.com/mattdesl/is-undo-redo) ####
+Bare-bones undo/redo key event check.
+
 ### Local Storage and Offline ###
 
 #### [level.js](http://github.com/maxogden/level.js) ####
