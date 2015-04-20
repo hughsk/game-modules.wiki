@@ -3,6 +3,10 @@ to add your own, the more the merrier.
 
 ### Projects/Frameworks ###
 
+#### [stack.gl](http://stack.gl/) ####
+
+stack.gl is an open software ecosystem for WebGL. You can find a full list of packages [here](http://stack.gl/packages/), many of which would be useful for game development.
+
 #### [voxel.js](http://voxeljs.com/) ####
 
 Modular minecraft in the browser! A lot of these modules were written for
