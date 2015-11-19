@@ -446,3 +446,6 @@ where you might want *a lot* of listeners with matching events and handlers.
 
 #### [bindlestiff](https://github.com/hughsk/bindlestiff) ####
 A light entity/component system that should integrate easily with other projects.
+
+#### [nano-ecs](https://github.com/noffle/nano-ecs) ####
+A nano-sized entity-component-system module that does one thing well: creating and managing a set of entities and their components.
