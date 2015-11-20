@@ -48,9 +48,13 @@ Use HTML5 web workers with the node stream API.
 #### [a-star](https://github.com/superjoe30/node-astar) ####
 [A* search algorithm](http://en.wikipedia.org/wiki/A*_search_algorithm).
 
+#### [fov-2d](http://github.com/noffle/fov-2d) ####
+Test whether a point is in an observer's field-of-view.
+
 #### [lsb](http://github.com/hughsk/lsb) ####
 Hide string data in the least-significant bits of an array - useful for
 embedding save files in screenshots, for example.
+
 
 ### Handling Time ###
 
@@ -163,11 +167,17 @@ for easier persistent storage with IndexedDB.
 #### [aabb-3d](https://github.com/chrisdickinson/aabb-3d) ####
 3d axis aligned bounding boxes, for basic collision handling.
 
+#### [collide-2d-aabb-tilemap](https://github.com/noffle/collide-2d-aabb-tilemap) ####
+Collision handling for bounding boxes and a tile map.
+
 #### [collide-2d-tilemap](https://github.com/chrisdickinson/collide-2d-tilemap) ####
 2d tilemap collisions made simple-ish.
 
 #### [collide-3d-tilemap](https://github.com/chrisdickinson/collide-3d-tilemap) ####
 3d tilemap collisions made simple-ish.
+
+#### [raycast-2d-tilemap](https://github.com/noffle/raycast-2d-tilemap) ####
+Test a ray for intersections against a 2D tile map.
 
 #### [spatial-events](https://github.com/chrisdickinson/spatial-events) ####
 A spatially-aware EventEmitter, designed to work in 3d space with aabb-3d.
